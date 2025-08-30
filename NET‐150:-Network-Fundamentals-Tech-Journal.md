@@ -1,1 +1,14 @@
-wedwed
+* 8/26/25 Virtual Machine Installation
+
+In this lab, I installed both Windows 10 and Kali Linux Virtual Machines so I could prepare myself for future labs that Professor Ginter will assign us on. For both Virtual Machines, I used Workstation 17 Pro as it is user-friendly and a quite a power VM. In Kali Linux, I used Wireshark, a free and open-source packet analyzer, to see and observe the traffic happening on our private network.
+
+* 8/29/25 Lab 1-1 - Network Connectivity testing
+
+In this lab, I used the Command prompt to test the network connectivity. I used "ipconfig ", "ipconfig /all", and "ping". Those 3 command prompts play different roles for you to identify different packets going through the network.
+
+ipconfig: is a Windows command-line utility that displays your Transmission Control Protocol/Internet Protocol (TCP/IP) network configuration and allows you to refresh DHCP and Domain Name System (DNS) settings
+
+ipconfig /all: is a command in Windows Command Prompt or PowerShell that displays comprehensive network configuration details for all network adapters on your computer, including IP addresses, subnet masks, default gateways, physical (MAC) addresses, and DNS server information
+
+Ping: The ping command is a network utility used to test the reachability of a host on an Internet Protocol (IP) network and to measure the round-trip time for messages sent from the originating host to a destination computer.
+
