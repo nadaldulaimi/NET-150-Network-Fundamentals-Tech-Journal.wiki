@@ -12,3 +12,11 @@ ipconfig /all: is a command in Windows Command Prompt or PowerShell that display
 
 Ping: The ping command is a network utility used to test the reachability of a host on an Internet Protocol (IP) network and to measure the round-trip time for messages sent from the originating host to a destination computer.
 
+
+* 9/2/25 Lab 1-1 - Network Connectivity testing Pt.2 
+
+I ran the command "tracert" to Google (www.google.com)
+
+As I ran the command "tracert", it gave me the results of 30 hops between me and Google.
+
+I typed in "bing.com" and it reveale
