@@ -25,3 +25,4 @@ I used the "nslookup" command and typed in "bing.com" and it revealed it had 2 I
 
 Finally, I put in Champlain College's domain, "www.champlain.edu". It revealed that it has 1 IPv4 and 2 IPv6 addresses.
 
+* 9/6/25 GINTER SHOULD HAVE BETTER INSTRUCTIONS FOR A INTRODUCTORY CLASS!!!!
