@@ -19,4 +19,9 @@ I ran the command "tracert" to Google (www.google.com)
 
 As I ran the command "tracert", it gave me the results of 30 hops between me and Google.
 
-I typed in "bing.com" and it reveale
+I used the "nslookup" command and typed in "bing.com" and it revealed it had 2 IPv4's and IPv6's addresses. 
+
+* 9/5/25 Lab 1-1 - Network Connectivity testing Pt.2 
+
+Finally, I put in Champlain College's domain, "www.champlain.edu". It revealed that it has 1 IPv4 and 2 IPv6 addresses.
+
