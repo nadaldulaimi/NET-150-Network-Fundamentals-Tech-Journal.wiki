@@ -25,4 +25,10 @@ I used the "nslookup" command and typed in "bing.com" and it revealed it had 2 I
 
 Finally, I put in Champlain College's domain, "www.champlain.edu". It revealed that it has 1 IPv4 and 2 IPv6 addresses.
 
-* 9/6/25 GINTER SHOULD HAVE BETTER INSTRUCTIONS FOR A INTRODUCTORY CLASS!!!!
+* 9/5/25 GINTER SHOULD HAVE BETTER INSTRUCTIONS FOR A INTRODUCTORY CLASS!!!!
+
+Jokes aside, I made an account for Cisco Packet Tracer. Cisco Packet Tracer is a free network simulation software developed by Cisco Systems that allows users to create, design, and experiment with virtual network topologies and device configurations in a risk-free, digital environment.
+
+In the Cisco Packet Tracer, I dragged and dropped 6 PCs and 2 Switches. To connect the PC's to their switches, I used a copper straight-through cable. To connect a switch to a switch, I used a copper corss-over cable. 
+
+In the lab, it says I have to configure PC0 and PC1 IP address. PC0 Ip4 is "192.168.3.100" and PC1 is "192.168.3.200". After configuration, I accessed the command prompt (click on PC -> deskptop -> command prompt), then I pinged PC1 Ip address from PC0 to receive a communication. It was a successful connection (0% loss).
