@@ -31,4 +31,22 @@ Jokes aside, I made an account for Cisco Packet Tracer. Cisco Packet Tracer is a
 
 In the Cisco Packet Tracer, I dragged and dropped 6 PCs and 2 Switches. To connect the PC's to their switches, I used a copper straight-through cable. To connect a switch to a switch, I used a copper corss-over cable. 
 
-In the lab, it says I have to configure PC0 and PC1 IP address. PC0 Ip4 is "192.168.3.100" and PC1 is "192.168.3.200". After configuration, I accessed the command prompt (click on PC -> deskptop -> command prompt), then I pinged PC1 Ip address from PC0 to receive a communication. It was a successful connection (0% loss).
+In the lab, it says I have to configure PC0 and PC1 IP address. PC0 Ip4 is "192.168.3.100" and PC1 is "192.168.3.200". After configuration, I accessed the command prompt (click on PC → desktop → command prompt), then I pinged PC1 IP address from PC0 to receive a communication. It was a successful connection (0% loss).
+
+* 9/9/25 - Lab 2-2 - Observing LAN Activity
+
+A MAC address is a 48-bit unique identifier assigned to a device’s network interface for local network communication. It has two parts: the first 3 bytes (OUI) identify the manufacturer, and the last 3 bytes uniquely identify the device.
+
+To get a MAC address, go to the command prompt or PowerShell and "ipconfig /all" and look for "Physical Address". That is your MAC address.
+
+Wireshark is a free tool that captures and analyzes network traffic in real time, helping users troubleshoot issues, study protocols, and detect suspicious activity by filtering and inspecting data packets. 
+
+To use it, simply click on the blue fin, and it automatically displays the packets that are being received on the network you are connected in.
+
+In Wireshark, you can find a specific protocol by using the **Display Filter bar** at the top of the window.
+
+* Lab
+
+In today's lab, I had to ping my virtual machine's IP address gateway and run it through Wireshark to inspect what destination it is going to. I also had to know the physical address (MAC) for my workstation by typing the command "ipconfig /all."
+
+Question, how can change the destination on Wireshark?
