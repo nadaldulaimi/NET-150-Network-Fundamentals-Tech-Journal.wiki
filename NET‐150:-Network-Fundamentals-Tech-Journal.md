@@ -59,4 +59,12 @@ Broadcast: “Who has 192.168.1.115? Tell 192.168.1.119.”
 ARP Reply Message:
 Point To Point: “192.168.1.115 is at 1c:69:7a:a6:49:4d.”
 
+* 9/16/25 LAB 3-2 - Exploring Broadcast Domains
 
+For today's lab, it was very short since I was unable to ping any of my classmates due to the firewall being turned on, preventing me from injecting into the computers, so we used this IP address, 192.168.1.250. 
+
+But first off, I pinged the Google's public DNS server (8.8.8.8). The source MAC address is (0c:59:9c:f7:de:30) and the destination address is (1c:69:7a:a6:49:00). 
+
+Now for the IP address, I pinged 192.168.1.250 and captured packets on Wireshark. The source MAC address is (0c:59:9c:f7:de:30) and the destination MAC address is (1c:69:7a:a6:49:00).
+
+Part 3 for the lab is impossible to do.
