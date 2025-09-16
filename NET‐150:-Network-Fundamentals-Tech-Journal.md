@@ -49,4 +49,14 @@ In Wireshark, you can find a specific protocol by using the **Display Filter bar
 
 In today's lab, I had to ping my virtual machine's IP address gateway and run it through Wireshark to inspect what destination it is going to. I also had to know the physical address (MAC) for my workstation by typing the command "ipconfig /all."
 
-Question, how can change the destination on Wireshark?
+* 9/11/25 Lab 3-1 - ARP Observation
+
+For this lab, I opened Wireshark and started to see multiple IP addresses on the Champlain College workstation computers. To see my IP addressing ping someone else's computer, I had to use the "ping" and "arp -a" commands. The "arp -a" command displays the arp cache in my computer. I then used the "ping" command and picked a number between 100-120 (192.168.1.115). When I pinged that Workstation PC, I opened Wireshark, filtered the search with "arp" and found the 192.168.1.115. This is what the replay message was.
+ARP Request Message:
+
+Broadcast: “Who has 192.168.1.115? Tell 192.168.1.119.”
+
+ARP Reply Message:
+Point To Point: “192.168.1.115 is at 1c:69:7a:a6:49:4d.”
+
+
