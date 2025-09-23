@@ -68,3 +68,19 @@ But first off, I pinged the Google's public DNS server (8.8.8.8). The source MAC
 Now for the IP address, I pinged 192.168.1.250 and captured packets on Wireshark. The source MAC address is (0c:59:9c:f7:de:30) and the destination MAC address is (1c:69:7a:a6:49:00).
 
 Part 3 for the lab is impossible to do.
+
+* 9/23/2025 Lab 4-1 Observing ARP in Packet Tracer
+
+For this lab, I configured 4 IP addresses on LAB computer and observed ARP packets in Cisco Packet Tracer. 
+
+PC0 - 10.10.10.100
+PC1 - 10.10.10.101
+PC2 - 10.10.10.102
+PC3 - 10.10.10.103
+
+ARP - Internet Address  Physical Address      Type
+      10.10.10.100      000b.be44.6037        dynamic
+      10.10.10.101      0007.ec54.a05d        dynamic
+      10.10.10.102      0001.4358.17bc        dynamic
+      10.10.10.103      00e0.8f45.9c6d        dynamic
+To get the the ARP cache, I typed in the command "arp -a". 
