@@ -84,3 +84,32 @@ ARP - Internet Address  Physical Address      Type
       10.10.10.102      0001.4358.17bc        dynamic
       10.10.10.103      00e0.8f45.9c6d        dynamic
 To get the the ARP cache, I typed in the command "arp -a". 
+
+* 9/23/2025 Lab 4-2 - Simple Routing Lab
+
+For this lab, I had to configure and observe a simple routed network. Professor Ginter gave us a Packet tracer file which included 3 PCs and a router. 
+
+What is a subnet mask?
+A subnet mask is a 32-bit number used in TCP/IP networks to define boundaries of a network by separating an IP address into its network and host components.
+
+To configure the default gateway and IP address of the computers, I clicked on each individually, and click on the "config" tab.
+
+IP address and subnet mask configuration:
+
+Switch → config → FastEthernet → "IP Address" "Subnet Mask"
+
+PC0
+   IP address: 192.168.1.10
+   Subnet Mask: 255.255.255.0
+PC1
+   IP address: 192.168.2.20
+   Subnet Mask: 255.255.255.0
+PC2
+   IP address: 192.168.3.30
+   Subnet Mask: 255.255.255.0
+
+Default Gateway configuration: 
+
+Any PC → Config → Settings → "Gateway"
+
+Once all that was configured successfully, I went to the "simulation" tab, which is on the bottom right of Cisco Packet Tracer". To make the readings simpler, I clicked on "edit filters," "Show all/None," and clicked on "ICMP". I successfully received packets from the 3 computers. 
