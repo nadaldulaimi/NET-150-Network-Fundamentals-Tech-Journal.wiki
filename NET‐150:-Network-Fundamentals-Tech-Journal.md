@@ -71,7 +71,7 @@ Part 3 for the lab is impossible to do.
 
 * 9/23/2025 Lab 4-1 Observing ARP in Packet Tracer
 
-For this lab, I configured 4 IP addresses on LAB computer and observed ARP packets in Cisco Packet Tracer. 
+For this lab, I configured 4 IP addresses on the LAB computer and observed ARP packets in Cisco Packet Tracer. 
 
 PC0 - 10.10.10.100
 PC1 - 10.10.10.101
@@ -83,16 +83,16 @@ ARP - Internet Address  Physical Address      Type
       10.10.10.101      0007.ec54.a05d        dynamic
       10.10.10.102      0001.4358.17bc        dynamic
       10.10.10.103      00e0.8f45.9c6d        dynamic
-To get the the ARP cache, I typed in the command "arp -a". 
+To get the ARP cache, I typed in the command "arp -a". 
 
 * 9/23/2025 Lab 4-2 - Simple Routing Lab
 
-For this lab, I had to configure and observe a simple routed network. Professor Ginter gave us a Packet tracer file which included 3 PCs and a router. 
+For this lab, I had to configure and observe a simple routed network. Professor Ginter gave us a Packet Tracer file, which included 3 PCs and a router. 
 
 What is a subnet mask?
 A subnet mask is a 32-bit number used in TCP/IP networks to define boundaries of a network by separating an IP address into its network and host components.
 
-To configure the default gateway and IP address of the computers, I clicked on each individually, and click on the "config" tab.
+To configure the default gateway and IP address of the computers, I clicked on each individually and clicked on the "config" tab.
 
 IP address and subnet mask configuration:
 
@@ -112,4 +112,35 @@ Default Gateway configuration:
 
 Any PC → Config → Settings → "Gateway"
 
-Once all that was configured successfully, I went to the "simulation" tab, which is on the bottom right of Cisco Packet Tracer". To make the readings simpler, I clicked on "edit filters," "Show all/None," and clicked on "ICMP". I successfully received packets from the 3 computers. 
+Once all that was configured successfully, I went to the "simulation" tab, which is on the bottom right of Cisco Packet Tracer. To make the readings simpler, I clicked on "edit filters," "Show all/None," and clicked on "ICMP". I successfully received packets from the 3 computers. 
+
+* 9/26/2025 Lab 4-3 Simple 2-Network Packet Tracer Lab
+
+For this lab, build and observe a simple network with 2 goals:
+* Observe the role of the router
+* Identify the impact of each as its own Broadcast Domain
+
+I set up 1 laptop, 2 switches (different names), 1 router, and 1 server.
+
+The laptop is called "Foster laptop". One switch is called the Foster switch, the router is called the CNCS router, the second switch is called the Skiff Switch, and the server is called the Skiff server.
+
+These devices were all connected to the router, but have different Ethernet names (FastEthernet0 and FastEthernet 1). For the router to receive packets, both Ethernet ports must be turned on. After that, I had to assign IP addresses to both switches.
+
+Foster Switch: 192.168.3.1 
+Skiff Switch: 192.168.1.1 
+
+Laptop and Server IP address and default gateway.
+
+Laptop:
+IP address: 192.168.3.20
+Default Gateway: 192.168.3.1
+
+Server:
+IP address: 192.168.1.40 
+Default Gateway: 192.168.1.1 
+
+I went onto the laptop and pinged the server. I received 3 packets, but one failed. Which is a successful ping.
+
+To check on the traffic analysis from the server to the laptop, I opened up the simulation (bottom right corner) and went back to the laptop. From there, I opened up the web browser and put in the server's IP address. A packet was received! Or an HTTP packet was received. 
+
+To save a router's config, click on the router, and there should be an "NVRAM" and click on save. To make sure it saved it, I turned off and on the router by going to the "physical" tab. It successfully saved, and when the router turned on, packets were still being received.
