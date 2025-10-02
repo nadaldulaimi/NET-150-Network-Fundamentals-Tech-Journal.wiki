@@ -144,3 +144,17 @@ I went onto the laptop and pinged the server. I received 3 packets, but one fail
 To check on the traffic analysis from the server to the laptop, I opened up the simulation (bottom right corner) and went back to the laptop. From there, I opened up the web browser and put in the server's IP address. A packet was received! Or an HTTP packet was received. 
 
 To save a router's config, click on the router, and there should be an "NVRAM" and click on save. To make sure it saved it, I turned off and on the router by going to the "physical" tab. It successfully saved, and when the router turned on, packets were still being received.
+
+* 10/1/2025 Lab 5-1 - Routing Lab
+
+For this lab, I was tasked to connect to a router and ping a computer from the other end.
+
+Computer A or Computer HELLO! was connected to the switch using a straight-through cable, while Computer B or Computer Ping Me was connected to the router through a crossover cable. 
+
+What is the difference between a straight-through and crossover cable?
+
+A straight-through cable connects different network devices, like a computer to a switch, with the same pin-to-pin wiring on both ends, while a crossover cable connects similar devices, such as two computers, by swapping to transmit and receive wire pairs at each end, allowing them to communicate directly.
+
+Tech Journal Entry: How I Connected to a Router
+
+To connect to the router in Packet Tracer, I first added the necessary network modules (PT-ROUTER-NM-1CFE x3) to provide FastEthernet interfaces. I then used a copper straight-through cables to connect the router interfaces to switches and end devices (computers). After successfully wiring, I accessed the router's CLI tab and entered configuration mode using the "enable" and "configure terminal" commands. From there, I assigned IP addresses and subnet masks (always automatic, but does not give you the desired subnet mask) to each FastEthernet interface and activated from with the "no shutdown" command. Once all interfaces were up, I could connect PCs to the router indirectly through switches/hubs, set their default gateways to the router's interface IP's, and verify connectivity by using the "ping" command.
