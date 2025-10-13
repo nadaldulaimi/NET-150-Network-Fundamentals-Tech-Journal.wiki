@@ -164,3 +164,7 @@ To connect to the router in Packet Tracer, I first added the necessary network m
 This lab involved creating a three router network (Joyce, Foster, and Skiff) using classful /27 subnetting and RIP version 2 routing. I configured each LAN, set up serial connections between routers, and used PDUs and pings to verify connectivity. 
 
 The biggest challenge I faced was with the Foster network, which refused to pass traffic even though all IP addresses, subnet masks, and gateways appeared correct. After extensive troubleshooting, I found that the Foster router’s LAN interface had been configured on the wrong physical port, the IP was applied to Gig0/0/0 while the cable was plugged into Gig0/1/0. Even after fixing that, my PDUs still did not succeed.
+
+10/13/2025 Lab 7.1 VLSM - Deliverables 2 & 3
+
+For Lab 7-1, I struggled and ultimately failed because I made a series of setup mistakes in Packet Tracer. The most challenging parts of the previous and the last few labs were having to make an IP, subnet masks, etc. I was not always the best at numbers as that is my difficulty. This lab and probably future labs to come will be near impossible for me to do. 
