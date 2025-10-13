@@ -158,3 +158,9 @@ A straight-through cable connects different network devices, like a computer to 
 Tech Journal Entry: How I Connected to a Router
 
 To connect to the router in Packet Tracer, I first added the necessary network modules (PT-ROUTER-NM-1CFE x3) to provide FastEthernet interfaces. I then used a copper straight-through cables to connect the router interfaces to switches and end devices (computers). After successfully wiring, I accessed the router's CLI tab and entered configuration mode using the "enable" and "configure terminal" commands. From there, I assigned IP addresses and subnet masks (always automatic, but does not give you the desired subnet mask) to each FastEthernet interface and activated from with the "no shutdown" command. Once all interfaces were up, I could connect PCs to the router indirectly through switches/hubs, set their default gateways to the router's interface IP's, and verify connectivity by using the "ping" command.
+
+10/13/2025 - Lab 6-2 - Classful Subnetting
+
+This lab involved creating a three router network (Joyce, Foster, and Skiff) using classful /27 subnetting and RIP version 2 routing. I configured each LAN, set up serial connections between routers, and used PDUs and pings to verify connectivity. 
+
+The biggest challenge I faced was with the Foster network, which refused to pass traffic even though all IP addresses, subnet masks, and gateways appeared correct. After extensive troubleshooting, I found that the Foster router’s LAN interface had been configured on the wrong physical port, the IP was applied to Gig0/0/0 while the cable was plugged into Gig0/1/0. Even after fixing that, my PDUs still did not succeed.
