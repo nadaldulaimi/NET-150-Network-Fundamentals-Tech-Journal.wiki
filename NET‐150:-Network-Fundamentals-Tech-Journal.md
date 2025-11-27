@@ -168,3 +168,7 @@ The biggest challenge I faced was with the Foster network, which refused to pass
 10/13/2025 Lab 7.1 VLSM - Deliverables 2 & 3
 
 For Lab 7-1, I struggled and ultimately failed because I made a series of setup mistakes in Packet Tracer. The most challenging parts of the previous and the last few labs were having to make an IP, subnet masks, etc. I was not always the best at numbers as that is my difficulty. This lab and probably future labs to come will be near impossible for me to do. 
+
+11/26/2025 Lab 10-1 Packet Tracer - RIP Lab
+
+In this RIP lab, I converted a static-route topology into a dynamic routing topology using RIPv2 on three routers (R1, R2, and R3). After enabling RIPv2 on each router with the version 2 command, I specified each router's directly connected networks using the appropriate network statements. Once that was configured, the routers automatically exchanged routing updates without the need for static routes. To verify this, I used the show ip route command and confirmed that each router successfully learned all LAN networks through RIP. 
