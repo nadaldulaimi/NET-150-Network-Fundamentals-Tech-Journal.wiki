@@ -172,3 +172,11 @@ For Lab 7-1, I struggled and ultimately failed because I made a series of setup 
 11/26/2025 Lab 10-1 Packet Tracer - RIP Lab
 
 In this RIP lab, I converted a static-route topology into a dynamic routing topology using RIPv2 on three routers (R1, R2, and R3). After enabling RIPv2 on each router with the version 2 command, I specified each router's directly connected networks using the appropriate network statements. Once that was configured, the routers automatically exchanged routing updates without the need for static routes. To verify this, I used the show ip route command and confirmed that each router successfully learned all LAN networks through RIP. 
+
+11/27/2025 Lab 11-1: VLANs in Packet Tracer Part 1
+
+In this pre-made lab, I had the task of creating VLANs for 9 different PC's and 3 different switches. We used the "trunk" access mode. For creating VLANs, I put in, VLAN 10 ENG, VLAN 20 MKT, VLAN 30, ACT. 
+
+To ping each computer, I had to assign the VLANs to which access port being FastEthernet 0/1 for VLAN 10, FastEthernet 0/2 for VLAN 20, and FastEthernet 0/3 VLAN 30. 
+
+To make it a trunk port, I simply went to GigabitEthernet 0/1 and changed the access port to "Trunk". 
